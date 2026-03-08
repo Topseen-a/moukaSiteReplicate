@@ -441,3 +441,42 @@ body {
   font-weight:600;
   text-decoration:none;
 }
+
+.footer{
+  background:#0b6b3a;
+  padding:50px 0 25px;
+  color:white;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+.footer-inner{
+  width:1100px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:200px;
+}
+
+.footer-col h4{
+  color:#ffe600;
+  font-size:14px;
+  margin-bottom:15px;
+}
+
+.footer-col p{
+  font-size:12px;
+  margin:6px 0;
+  color:#e3efe8;
+  cursor:pointer;
+}
+
+.footer-col p:hover{
+  text-decoration:underline;
+}
+
+.footer-bottom{
+  text-align:center;
+  margin-top:35px;
+  font-size:11px;
+  color:#d7e8dd;
+}
